@@ -5,11 +5,20 @@ const ARCHIVOS_OFFLINE = [
   './index.html',
   './manifest.json',
   './fondo-carnet.png',
+  // Identidad
   './cedula.jpg',
+  './curp.jpg',
   './pasaporte.jpg',
+  // Vouchers y Contrarecibos
   './vouchers.pdf',
+  './vouchers_activacion.pdf',
+  './vouchers_qfs.pdf',
+  './vouchers_salvando_vidas.pdf',
+  './vouchers_arita_la_plebeya.pdf',
   './contrarecibos.pdf',
+  // Contratos y Documentos
   './contratos.pdf',
+  './vouchers_contratos.pdf',
   './nda.pdf',
   './cis.pdf',
   './w8.pdf',
